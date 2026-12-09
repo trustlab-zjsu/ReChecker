@@ -186,14 +186,18 @@ for i in $(seq 1 10); do python SmConVulDetector.py | tee evaluations/logs/blstm
 ```
 Then, you can find the training results in the `evaluations/logs`.
 
+## Citation
 
-## References
-```
+If you use this work, please cite the [paper](https://doi.org/10.1109/ACCESS.2020.2969429).
+
+```bibtex
 @article{qian2020towards,
-  title={Towards Automated Reentrancy Detection for Smart Contracts Based on Sequential Models},
-  author={Qian, Peng and Liu, Zhenguang and He, Qinming and Zimmermann, Roger and Wang, Xun},
-  journal={IEEE Access},
-  year={2020},
-  publisher={IEEE}
+  title = {Towards Automated Reentrancy Detection for Smart Contracts Based on Sequential Models},
+  author = {Qian, Peng and Liu, Zhenguang and He, Qinming and Zimmermann, Roger and Wang, Xun},
+  journal = {IEEE Access},
+  year = {2020},
+  volume = {8},
+  pages = {19685--19695},
+  doi = {10.1109/ACCESS.2020.2969429}
 }
 ```

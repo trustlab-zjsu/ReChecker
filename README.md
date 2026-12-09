@@ -188,16 +188,18 @@ Then, you can find the training results in the `evaluations/logs`.
 
 ## Citation
 
-If you use this work, please cite the [paper](https://doi.org/10.1109/ACCESS.2020.2969429).
+The BibTeX below is the original Google Scholar export.
+
+[Published paper](https://doi.org/10.1109/ACCESS.2020.2969429) · [Google Scholar](https://scholar.google.com/scholar?q=%22Towards+Automated+Reentrancy+Detection+for+Smart+Contracts+Based+on+Sequential+Models%22)
 
 ```bibtex
 @article{qian2020towards,
-  title = {Towards Automated Reentrancy Detection for Smart Contracts Based on Sequential Models},
-  author = {Qian, Peng and Liu, Zhenguang and He, Qinming and Zimmermann, Roger and Wang, Xun},
-  journal = {IEEE Access},
-  year = {2020},
-  volume = {8},
-  pages = {19685--19695},
-  doi = {10.1109/ACCESS.2020.2969429}
+  title={Towards automated reentrancy detection for smart contracts based on sequential models},
+  author={Qian, Peng and Liu, Zhenguang and He, Qinming and Zimmermann, Roger and Wang, Xun},
+  journal={IEEE access},
+  volume={8},
+  pages={19685--19695},
+  year={2020},
+  publisher={IEEE}
 }
 ```

@@ -188,8 +188,6 @@ Then, you can find the training results in the `evaluations/logs`.
 
 ## Citation
 
-The BibTeX below is the original Google Scholar export.
-
 [Published paper](https://doi.org/10.1109/ACCESS.2020.2969429) · [Google Scholar](https://scholar.google.com/scholar?q=%22Towards+Automated+Reentrancy+Detection+for+Smart+Contracts+Based+on+Sequential+Models%22)
 
 ```bibtex
